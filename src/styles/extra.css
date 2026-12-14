@@ -1,0 +1,347 @@
+/* ============ Component polish & composition helpers ============ */
+
+/* Charts */
+.chart__labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 6px;
+  font-size: 8px;
+  font-weight: 600;
+  color: var(--muted-soft);
+}
+
+.weight-chart {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.weight-chart__legend {
+  display: flex;
+  gap: 14px;
+  margin-top: 2px;
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.weight-chart__legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dot--sage {
+  background: var(--sage-500);
+}
+
+.dot--peach {
+  background: var(--peach-400);
+}
+
+/* Client card internals */
+.client-card__top-text {
+  min-width: 0;
+}
+
+.client-card__label {
+  margin-bottom: 6px;
+}
+
+/* Diary */
+.diary__sent {
+  font-size: 10.5px;
+  line-height: 1.45;
+  color: var(--sage-700);
+  background: var(--sage-50);
+  border-radius: 10px;
+  padding: 8px 10px;
+}
+
+/* Small composition cards */
+.mini-card {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  padding: 12px;
+  border-radius: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-md);
+}
+
+.mini-card__label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted-soft);
+}
+
+.mini-card__value {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.mini-client-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+@media (max-width: 520px) {
+  .mini-client-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Panel helpers */
+.panel__hint {
+  font-size: 10.5px;
+  color: var(--muted-soft);
+}
+
+/* Program rows (trainer) */
+.program-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.program-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+}
+
+.program-row__name {
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.program-row__meta {
+  font-size: 10px;
+  color: var(--muted-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.program-row__count {
+  margin-left: auto;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: var(--sage-100);
+  color: var(--sage-700);
+  font-size: 10px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.icon-tile--sm {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+}
+
+@media (max-width: 1000px) {
+  .program-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Program cards (client) */
+.program-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.program-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 18px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 26px -24px rgba(39, 57, 47, 0.5);
+}
+
+.program-card__top {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.program-card__title {
+  font-size: 12.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.program-card__meta {
+  font-size: 9.5px;
+  color: var(--muted-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.program-card__value {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--sage-700);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 620px) {
+  .program-card-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Client dashboard aside */
+.client-aside {
+  min-width: 0;
+  align-self: start;
+}
+
+/* Photo in cards */
+.photo-card > .photo {
+  position: absolute;
+  inset: 0;
+}
+
+.photo-card__overlay .widget__title {
+  font-size: 9.5px;
+}
+
+.photo-card__overlay {
+  max-width: 190px;
+}
+
+.photo__leaf {
+  right: 10px;
+  bottom: 10px;
+  width: 96px;
+}
+
+/* Inner page hero */
+.page-hero {
+  display: block;
+  padding-block: clamp(36px, 5.5vw, 68px) clamp(24px, 3.5vw, 40px);
+}
+
+.page-hero__inner {
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: clamp(28px, 4.4vw, 60px);
+  align-items: center;
+}
+
+.page-hero__inner--plain {
+  grid-template-columns: 1fr;
+}
+
+.page-hero__visual {
+  min-width: 0;
+}
+
+@media (max-width: 880px) {
+  .page-hero__inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Photo panels for inner pages */
+.photo-panel {
+  position: relative;
+  min-height: 430px;
+  border-radius: 34px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+}
+
+.photo-panel > .photo {
+  position: absolute;
+  inset: 0;
+}
+
+.photo-panel__badge {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 3;
+}
+
+.photo-panel__card {
+  position: absolute;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 3;
+  padding: 14px;
+  border-radius: 18px;
+  background: rgba(255, 253, 248, 0.96);
+  border: 1px solid rgba(255, 253, 248, 0.7);
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(8px);
+}
+
+/* Feature grid variants */
+.feature-grid--three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1020px) {
+  .feature-grid--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .feature-grid--three {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Top bar action sizing */
+.shell__top-actions .btn--soft {
+  padding: 9px 16px;
+  font-size: 12px;
+}
+
+.shell__top-actions .btn--soft svg {
+  width: 14px;
+  height: 14px;
+}
+
+@media (max-width: 700px) {
+  .shell__top-actions .btn--soft {
+    display: none;
+  }
+}
+
+/* Schedule columns align with day headers (no gaps between day columns) */
+.schedule__top {
+  column-gap: 0;
+}
+
+/* Fine print */
+.micro {
+  font-size: 12px;
+  color: var(--muted-soft);
+}

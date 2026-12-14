@@ -1,0 +1,59 @@
+:root {
+  color-scheme: light;
+
+  /* Text */
+  --ink: #1e2a24;
+  --ink-soft: #35453c;
+  --muted: #6f7d74;
+  --muted-soft: #93a096;
+
+  /* Surfaces */
+  --cream: #f7f5ef;
+  --cream-deep: #f1eee3;
+  --paper: #fffdf8;
+  --paper-soft: #fbf9f2;
+  --line: #e6e1d4;
+  --line-strong: #d6cfbc;
+
+  /* Sage */
+  --sage-50: #f2f6ef;
+  --sage-100: #e9f0e4;
+  --sage-200: #d9e5d2;
+  --sage-300: #c2d3b9;
+  --sage-400: #a4bd9c;
+  --sage-500: #86a383;
+  --sage-600: #67866a;
+  --sage-700: #4a6650;
+
+  /* Accents */
+  --peach-100: #fbeee4;
+  --peach-200: #f7e1d0;
+  --peach-300: #eec8a8;
+  --peach-400: #e2ad84;
+  --sky-100: #eaf1f2;
+  --sky-200: #d9e6e7;
+  --sky-300: #b9d0d2;
+  --rose-200: #f4dcd6;
+  --sand-200: #ece4d3;
+
+  /* Geometry */
+  --r-xs: 10px;
+  --r-sm: 14px;
+  --r-md: 20px;
+  --r-lg: 28px;
+  --r-xl: 40px;
+
+  /* Elevation */
+  --shadow-xs: 0 2px 6px -2px rgba(39, 57, 47, 0.18);
+  --shadow-sm: 0 10px 24px -16px rgba(39, 57, 47, 0.42);
+  --shadow-md: 0 26px 54px -34px rgba(39, 57, 47, 0.5);
+  --shadow-lg: 0 60px 100px -60px rgba(39, 57, 47, 0.55);
+
+  /* Type */
+  --font-display: 'Onest', 'Manrope', system-ui, -apple-system, sans-serif;
+  --font-body: 'Manrope', system-ui, -apple-system, sans-serif;
+
+  /* Layout */
+  --container: 1220px;
+  --gutter: 24px;
+}
